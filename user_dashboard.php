@@ -120,6 +120,18 @@ include 'db_connection.php';
     <div>
         Welcom back, <?php echo $user_data['full_name'] . "!";?>
     </div>
+    <div>
+        <table>
+            <tr>
+                <th>Username</th>
+                <th>Email</th>
+            <tr>
+            <tr>
+                <th><?php echo $user_data['username'] ?></th>
+                <th><?php echo $user_data['email'] ?></th>
+            </tr>
+        </table>
+    </div>
 
 
     <form action="logout.php" method="post">
