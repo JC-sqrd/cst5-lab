@@ -16,7 +16,6 @@ $result = $stmt->get_result();
 if($result->num_rows > 0){
     $row = $result->fetch_assoc();
 
-    // if($password == $row['password']){
     if(password_verify($password, $row['password']))
     {
         $_SESSION['usrID'] = $row['id'];
@@ -34,16 +33,11 @@ if($result->num_rows > 0){
         }
     }
     else {
-        echo "Error!";
+        echo "Error! Your credentials did not match any in out database!";
     }
 }else{
      echo "invalid username and password!";
-
 }
-
-
-
-
 }
 
 $conn->close();
